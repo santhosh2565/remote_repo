@@ -1,1 +1,8 @@
 console.log("Page is Running check")
+
+function add(a, b) {
+    return a + b
+}
+
+const res = add(5, 8)
+console.log("Result = ", res)
