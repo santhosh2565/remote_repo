@@ -11,3 +11,8 @@ const sampleArray = ["Dog", "Cat", "Cow", "Goat"]
 sampleArray.forEach(animal => {
     console.log("I have ", animal)
 });
+
+const fruits = ["Banana", "Orange", "Apple", "Mango"]
+console.log(fruits)
+fruits.sort()
+console.log(fruits)
