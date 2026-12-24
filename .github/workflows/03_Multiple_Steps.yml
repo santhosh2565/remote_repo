@@ -1,0 +1,16 @@
+name: 03 - Multiple Steps 
+
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Multiple Echo Commands
+        run: |
+          echo "Workflow Staring"
+          echo "This is Step 1"
+          echo "This is Step 2"
+          echo "This is Step 3"
+          echo "Workflow completed"
