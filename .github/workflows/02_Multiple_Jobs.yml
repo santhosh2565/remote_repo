@@ -1,0 +1,19 @@
+name: 02 - Multiple Jobs 
+
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Building application"
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Testing application"
+
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Checking security"
